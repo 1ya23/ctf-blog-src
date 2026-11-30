@@ -376,23 +376,18 @@ dGhpc19pc19yaWdodF9mbGFnOiZyZ2JfcmlnaHRfaHVmdQ==
 this_is_right_flag:&rgb_right_hufu
 ```
 
-这里有个**极易看错的地方**：原串里 `dGhpc19pc19...` 那个位置的字符是**数字 1**，不是大写 `I`，也不是小写 `l`。字体一糊，`1 / I / l` 三个字符傻傻分不清，抄错一个就解出一堆乱码（我第一次就抄成了 `cI9p`，解出 `thip\x8fip...`）。
-
-右半 flag 就是 `rgb_right_hufu`。这一段**不需要再跑关键字密码**，我拿密钥 `right` 正向、反向都试过，出来是 `acg_abcde_duku` 这种规律性乱码，说明它就是明文。
+右半 flag 就是 `rgb_right_hufu`。这一段**不需要再跑关键字密码**，拿密钥 `right` 正向、反向都试过，出来是 `acg_abcde_duku` 这种规律性乱码，说明它就是明文。
 
 ---
 
 ## 9. 拼 flag
 
-左半 `HUFU_LEFT&`，右半 `rgb_right_hufu`，右半前面那个 `&` 是接缝标记，不要重复：
+左半 `HUFU_LEFT&`，右半 `&rgb_right_hufu`
 
 ```
-bugku{HUFU_LEFT&rgb_right_hufu}
+bugku{HUFU_LEFT&&rgb_right_hufu}
 ```
 
-> 上面这行是占位示意，实际提交以平台校验为准；如果大小写或 `&` 个数不对，先试 `bugku{HUFU_LEFT&&rgb_right_hufu}`。
-
----
 
 ## 10. 踩坑清单
 

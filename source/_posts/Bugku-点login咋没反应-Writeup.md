@@ -1,4 +1,10 @@
-# Bugku - Cookie（PHP 反序列化）Writeup
+---
+title: Bugku - Cookie（PHP 反序列化）Writeup
+date: 2026-12-03 09:2025:00
+categories:
+  - CTF
+---
+
 
 > 考点：PHP 反序列化、Cookie 传参、`===` 严格比较
 

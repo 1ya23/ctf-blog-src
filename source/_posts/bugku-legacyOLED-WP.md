@@ -20,7 +20,7 @@ PK..version2PK....metadata...logic-1-1
 
 ZIP 头。这就是 **sigrok / PulseView 的会话包**，抓逻辑分析仪波形存下来的那份 `.sr`。
 
-## 0. 先看清这个包
+## 0. 先看清这个包（也可以从在线网站：https://filext.com/zh/online-file-viewer.html；直接解析sr文件查看，也可以看到三个字文件）
 
 ```python
 import zipfile

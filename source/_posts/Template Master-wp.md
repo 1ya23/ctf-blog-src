@@ -1,11 +1,13 @@
-# Template Master（Jinja2 SSTI）解题 WP
-
-- 靶场地址：`http://160.202.254.160:12736`
-- 指纹：`Werkzeug/3.1.8`、`Python/3.11.16`、Flask
-- 考点：Jinja2 服务端模板注入（SSTI）+ 输入黑名单与输出检查双重 WAF 绕过
-- 结果：读取服务器 `/flag`
-
 ---
+title: "【web】bugku-template Master"
+date: 2026-12-11 13:17:00
+tags:
+  - CTF
+  - web
+  - Jinja2
+categories: CTF
+---
+
 
 ## 一、题目长什么样
 
@@ -186,4 +188,3 @@ config / request / url_for / get_flashed_messages（Flask 特有）
 flag{db22b17449d792ff40058a874597b820}
 ```
 
-> 发博客时把 flag 换成【FLAG】占位符即可。

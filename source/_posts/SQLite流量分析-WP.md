@@ -10,8 +10,6 @@ tags:
   - SQLite
 categories: CTF
 ---
-
-> 发布前记得把文中的 flag 换成占位符，题目名按平台实际名称替换。
 > 本文所有结论都来自附件 `sqlite.pcapng` 本身的字段，没有猜。
 
 ## 一、题目信息

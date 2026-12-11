@@ -10,7 +10,6 @@ categories: CTF
 
 > 一个“个性化问候语生成器”，输入名字就返回问候语。题目说输入和输出都做了安全检查，最后还是靠 Jinja2 模板注入把 `/flag` 读了出来。
 
-{% raw %}
 
 ## 一、题目信息
 
@@ -32,7 +31,7 @@ categories: CTF
 - 输入层：关键字黑名单
 - 输出层：渲染结果敏感词检查
 
----
+
 
 ## 三、解题思路总览
 
@@ -42,7 +41,7 @@ categories: CTF
 4. 执行命令后，输出用 base64 编码绕过输出检查
 5. 解码拿 flag
 
----
+
 
 ## 四、复现步骤
 
@@ -120,7 +119,6 @@ echo ZmxhZ3tkYjIyYjE3NDQ5ZDc5MmZmNDAwNThhODc0NTk3YjgyMH0K | base64 -d
 # flag{db22b17449d792ff40058a874597b820}
 ```
 
----
 
 ## 五、小知识点
 
@@ -185,7 +183,7 @@ config / request / url_for / get_flashed_messages（Flask 特有）
 - 输入用白名单，不要只靠黑名单
 - 输出检查不能替代根本修复
 
----
+
 
 ## 六、踩坑记录
 
@@ -194,7 +192,7 @@ config / request / url_for / get_flashed_messages（Flask 特有）
 3. 页面 UTF-8 在部分终端里显示乱码，不影响提交和结果。
 4. 用 `{{ lipsum }}` 看到的是函数对象，说明 `lipsum` 是 Jinja2 全局，可直接链到 `__globals__`。
 
----
+
 
 ## 七、答案
 
@@ -202,4 +200,3 @@ config / request / url_for / get_flashed_messages（Flask 特有）
 flag{db22b17449d792ff40058a874597b820}
 ```
 
-{% endraw %}

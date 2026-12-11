@@ -8,6 +8,7 @@ tags:
 categories: CTF
 ---
 
+{% raw %}
 
 ## 一、题目长什么样
 
@@ -187,4 +188,6 @@ config / request / url_for / get_flashed_messages（Flask 特有）
 ```text
 flag{db22b17449d792ff40058a874597b820}
 ```
+
+{% endraw %}
 

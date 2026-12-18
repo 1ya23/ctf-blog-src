@@ -30,8 +30,6 @@ foreach($ban as $word){
 
 核心：黑名单关键词嵌入字符串中间；中间的关键词被 `str_replace` 删除，左右两段拼接还原出目标关键词。
 
-表格
-
 | 原始关键词 | 双写构造 | 效果 |
 | --- | --- | --- |
 | `union` | `ununionion` | 删除中间 `union` → `union` |

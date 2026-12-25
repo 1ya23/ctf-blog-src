@@ -1,10 +1,11 @@
+---
 title: "【web】 buuctf-HTTP"
 date: 2026-12-25 14:09:00
 tags:
-
   - CTF
-  - 响应头伪造
-    categories: buuctf-CTF-web
+  - 请求头伪造
+categories: buuctf-CTF-web
+---
 
 # [极客大挑战 2019] Http — Writeup
 
